@@ -1,0 +1,467 @@
+*{
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+html{
+
+    scroll-behavior: smooth;
+
+}
+
+body{
+
+    font-family: 'Montserrat', sans-serif;
+
+    background: #f5f7fb;
+
+    color: #222;
+
+}
+
+/* HEADER */
+
+.header{
+
+    width: 100%;
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 20px 8%;
+
+    background: #0f172a;
+
+    z-index: 1000;
+
+}
+
+.logo{
+
+    color: white;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+}
+
+.navbar a{
+
+    color: white;
+
+    text-decoration: none;
+
+    margin-left: 30px;
+
+    transition: 0.3s;
+
+    font-weight: 500;
+
+}
+
+.navbar a:hover{
+
+    color: #60a5fa;
+
+}
+
+/* HERO */
+
+.hero{
+
+    min-height: 100vh;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 120px 8% 60px;
+
+    background:
+
+    linear-gradient(rgba(15,23,42,0.75), rgba(15,23,42,0.75)),
+
+    url('https://sun9-63.userapi.com/s/v1/ig2/GqCx1YLL7JdFyzWu0k6YMzmRh0vs7skdWCF16qGbf5nYTjLAUDE-hfEBrQdEdCgFQjVTPOMAvUsBeMKLCebaSgTA.jpg?quality=96&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1200x800&from=bu&u=IXyg5CQFk59JhgtVUTToFXfidP_NeatqojJ1Z0topGE&cs=1200x0');
+
+    background-size: cover;
+
+    background-position: center;
+
+    color: white;
+
+}
+
+.hero-content{
+
+    max-width: 700px;
+
+}
+
+.hero-content h1{
+
+    font-size: 58px;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+
+}
+
+.hero-content p{
+
+    font-size: 20px;
+
+    margin-bottom: 35px;
+
+    color: #dbeafe;
+
+}
+
+.btn{
+
+    display: inline-block;
+
+    padding: 15px 35px;
+
+    background: #2563eb;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 50px;
+
+    transition: 0.3s;
+
+}
+
+.btn:hover{
+
+    background: #1d4ed8;
+
+    transform: translateY(-3px);
+
+}
+
+/* SECTIONS */
+
+section{
+
+    padding: 90px 8%;
+
+}
+
+.section-title{
+
+    text-align: center;
+
+    margin-bottom: 60px;
+
+}
+
+.section-title h2{
+
+    font-size: 42px;
+
+    margin-bottom: 15px;
+
+    color: #0f172a;
+
+}
+
+.section-title p{
+
+    color: #64748b;
+
+
+}
+
+/* SERVICES */
+
+.services{
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+    gap: 30px;
+
+}
+
+.card{
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+
+}
+
+.card:hover{
+
+    transform: translateY(-10px);
+
+}
+
+.card h3{
+
+    margin-bottom: 15px;
+
+    color: #1e3a8a;
+
+}
+
+.card p{
+
+    color: #475569;
+
+}
+
+/* CONSULTATION */
+
+.consultation-container{
+
+    background: linear-gradient(135deg,#1e3a8a,#2563eb);
+
+    padding: 60px;
+
+    border-radius: 30px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 40px;
+
+    flex-wrap: wrap;
+
+    color: white;
+
+}
+
+.consultation-text{
+
+    flex: 1;
+
+    min-width: 280px;
+
+}
+
+.consultation-text h2{
+
+    font-size: 42px;
+
+    margin-bottom: 20px;
+
+}
+
+.consultation-form{
+
+    flex: 1;
+
+    min-width: 280px;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+}
+
+.consultation-form input,
+
+.consultation-form textarea{
+
+    width: 100%;
+
+    padding: 15px;
+
+    margin-bottom: 20px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #f1f5f9;
+
+    font-size: 16px;
+
+    font-family: inherit;
+
+}
+
+.consultation-form textarea{
+
+    resize: none;
+
+    height: 120px;
+
+}
+
+.consultation-form button{
+
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #2563eb;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.consultation-form button:hover{
+
+    background: #1d4ed8;
+
+}
+
+/* CASES */
+
+.cases{
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+
+    gap: 30px;
+
+}
+
+.case-card{
+
+    background: white;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+
+}
+
+.case-card:hover{
+
+    transform: scale(1.03);
+
+}
+
+.case-card img{
+
+    width: 100%;
+
+    height: 230px;
+
+    object-fit: cover;
+
+}
+
+.case-content{
+
+    padding: 25px;
+
+}
+
+.case-content h3{
+
+    margin-bottom: 15px;
+
+}
+
+.case-content p{
+
+    color: #64748b;
+
+
+}
+
+/* FOOTER */
+
+footer{
+
+    background: #0f172a;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px;
+
+}
+
+/* ADAPTIVE */
+
+max-width: 900px{
+
+    .hero-content h1{
+
+        font-size: 42px;
+
+    }
+
+    .navbar{
+
+        display: none;
+
+    }
+
+    .consultation-container{
+
+        padding: 40px 25px;
+
+    }
+
+}
+
+max-width: 600px{
+
+    .hero-content h1{
+
+        font-size: 34px;
+
+    }
+
+    .section-title h2,
+
+    .consultation-text h2{
+
+        font-size: 32px;
+
+    }
+
+}

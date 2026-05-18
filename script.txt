@@ -1,0 +1,42 @@
+// Плавное появление карточек при прокрутке
+
+const cards = document.querySelectorAll(".card, .case-card");
+
+window.addEventListener("scroll", () => {
+
+    cards.forEach(card => {
+
+        const cardTop = card.getBoundingClientRect().top;
+
+        if(cardTop < window.innerHeight - 100){
+            card.style.opacity = "1";
+            card.style.transform = "translateY(0)";
+        }
+
+    });
+
+});
+
+// Начальные стили для анимации
+
+cards.forEach(card => {
+
+    card.style.opacity = "0";
+    card.style.transform = "translateY(50px)";
+    card.style.transition = "0.6s";
+
+});
+
+// Отправка формы
+
+const form = document.getElementById("consultForm");
+
+form.addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+    alert("Заявка успешно отправлена!");
+
+    form.reset();
+
+});
